@@ -33848,7 +33848,7 @@ function getIDToken(aud) {
 
 //# sourceMappingURL=core.js.map
 ;// ./version.js
-const taskVersion = '3.2.0';
+const taskVersion = '3.3.0';
 
 
 ;// ./task.js
